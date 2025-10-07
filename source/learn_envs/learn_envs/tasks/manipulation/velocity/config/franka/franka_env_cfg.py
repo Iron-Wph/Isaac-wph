@@ -7,7 +7,7 @@ from learn_envs.tasks.manipulation.velocity.manipulation_env_cfg import Manipula
 ##
 
 # 更换机器人
-from isaaclab_assets.robots.franka import FRANKA_PANDA_CFG  # isort: skip
+from isaaclab_assets.robots.franka import FRANKA_PANDA_CFG, FRANKA_PANDA_HIGH_PD_CFG  # isort: skip
 
 
 @configclass
@@ -16,7 +16,7 @@ class FrankaEnvCfg(ManipulationEnvCfg):
         # post init of parent
         super().__post_init__()
         # switch robot to franka
-        self.scene.robot = FRANKA_PANDA_CFG.replace(prim_path="{ENV_REGEX_NS}/Robot")
+        self.scene.robot = FRANKA_PANDA_HIGH_PD_CFG.replace(prim_path="{ENV_REGEX_NS}/Robot")
 
 
 @configclass

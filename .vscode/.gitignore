@@ -8,3 +8,6 @@
 # Ignore all other files
 .python.env
 *.json
+
+policy/openvla/openvla/openvla-7b/
+policy/openvla-oft/moojink/
